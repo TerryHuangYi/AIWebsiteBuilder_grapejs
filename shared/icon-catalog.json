@@ -1,0 +1,14 @@
+[
+  { "id": "factory", "label": "工厂", "description": "适合工业、制造、产线主题" },
+  { "id": "cpu", "label": "芯片", "description": "适合系统、平台、智能能力" },
+  { "id": "bot", "label": "机器人", "description": "适合自动化、机器人、AI 主题" },
+  { "id": "chart", "label": "图表", "description": "适合指标、增长、数据表达" },
+  { "id": "shield", "label": "盾牌", "description": "适合稳定性、安全、可靠性" },
+  { "id": "gear", "label": "齿轮", "description": "适合工程、实施、服务流程" },
+  { "id": "bolt", "label": "闪电", "description": "适合效率、提速、快速交付" },
+  { "id": "network", "label": "网络", "description": "适合连接、集成、系统联动" },
+  { "id": "clock", "label": "时钟", "description": "适合时效、周期、交付节点" },
+  { "id": "spark", "label": "火花", "description": "适合亮点、创新、品牌开场" },
+  { "id": "message", "label": "消息", "description": "适合咨询、联系、转化入口" },
+  { "id": "check", "label": "对勾", "description": "适合结果、确认、已完成事项" }
+]

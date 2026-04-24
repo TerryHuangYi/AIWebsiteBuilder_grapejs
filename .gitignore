@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+.idea/
+*.log
+.DS_Store

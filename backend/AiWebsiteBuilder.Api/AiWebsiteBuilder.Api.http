@@ -1,0 +1,10 @@
+@AiWebsiteBuilder_Api_HostAddress = http://localhost:5088
+
+POST {{AiWebsiteBuilder_Api_HostAddress}}/api/ai/site/generate
+Content-Type: application/json
+
+{
+  "prompt": "做一个蓝色科技风企业官网，包含首屏、功能介绍、案例展示和联系方式",
+  "language": "zh-CN",
+  "style": "flat-blue-industrial"
+}

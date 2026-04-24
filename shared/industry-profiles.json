@@ -1,0 +1,155 @@
+[
+  {
+    "id": "b2b-solution",
+    "label": "B2B 解决方案",
+    "description": "适合工业制造、软件平台、企业服务、自动化与数字化升级类官网。",
+    "matchKeywords": ["工业", "制造", "工厂", "自动化", "设备", "系统", "平台", "软件", "saas", "企业服务", "数字化", "产线", "能源", "物流", "供应链"],
+    "fitIndustries": ["工业", "制造", "软件", "企业服务", "自动化"],
+    "themePreset": "flat-blue-industrial",
+    "iconDensity": "full",
+    "preferredBlocks": ["site-header", "hero", "feature-grid", "stats-strip", "process-steps", "showcase-grid", "logo-cloud", "contact-cta", "site-footer"],
+    "avoidBlocks": [],
+    "preferredVariants": {
+      "site-header": ["nav-cta", "sticky-nav", "compact-bar"],
+      "hero": ["split-metric", "compact"],
+      "feature-grid": ["split-cards", "three-column", "feature-list"],
+      "stats-strip": ["four-stats", "cards"],
+      "process-steps": ["numbered", "timeline"],
+      "showcase-grid": ["spotlight", "two-column"],
+      "contact-cta": ["split", "compact"],
+      "site-footer": ["info-columns", "contact-footer"]
+    },
+    "avoidVariants": {
+      "hero": ["centered"]
+    },
+    "ctaLexicon": ["预约咨询", "获取方案", "申请演示", "联系顾问"],
+    "imageHints": ["工厂产线", "设备控制台", "工程师协作", "工业监控大屏"]
+  },
+  {
+    "id": "emotional-premium",
+    "label": "情绪化高端品牌",
+    "description": "适合婚礼策划、摄影、美业、家居定制、精品服务等强调氛围与质感的品牌页面。",
+    "matchKeywords": ["婚礼", "婚庆", "婚纱", "摄影", "写真", "美学", "美业", "家居", "软装", "高端定制", "品牌馆", "工作室"],
+    "fitIndustries": ["婚礼", "摄影", "美业", "高端定制", "家居"],
+    "themePreset": "warm-romance-editorial",
+    "iconDensity": "none",
+    "preferredBlocks": ["site-header", "hero", "showcase-grid", "feature-grid", "testimonial-grid", "process-steps", "contact-cta", "site-footer"],
+    "avoidBlocks": ["stats-strip"],
+    "preferredVariants": {
+      "site-header": ["brand-bar", "center-nav", "nav-cta"],
+      "hero": ["immersive-story", "centered", "compact"],
+      "feature-grid": ["lifestyle-cards", "three-column", "split-cards"],
+      "showcase-grid": ["editorial-cases", "spotlight", "two-column"],
+      "testimonial-grid": ["editorial-quotes", "spotlight", "three-column"],
+      "contact-cta": ["centered", "split"],
+      "site-footer": ["simple-bar", "contact-footer"]
+    },
+    "avoidVariants": {
+      "hero": ["split-metric"],
+      "site-header": ["compact-bar"]
+    },
+    "ctaLexicon": ["查看案例", "预约档期", "咨询方案", "获取报价"],
+    "imageHints": ["仪式现场", "人物特写", "空间布置", "氛围细节"]
+  },
+  {
+    "id": "trust-service",
+    "label": "专业信任服务",
+    "description": "适合法律、医疗、教育、财税、咨询等以可信赖、清晰说明为主的服务网站。",
+    "matchKeywords": ["律师", "律所", "法律", "医疗", "诊所", "医院", "教育", "培训", "财税", "会计", "咨询", "顾问", "留学", "课程"],
+    "fitIndustries": ["法律", "医疗", "教育", "财税", "咨询"],
+    "themePreset": "clean-trust-blue",
+    "iconDensity": "minimal",
+    "preferredBlocks": ["site-header", "hero", "feature-grid", "process-steps", "faq-list", "testimonial-grid", "contact-cta", "site-footer"],
+    "avoidBlocks": [],
+    "preferredVariants": {
+      "site-header": ["trust-nav", "nav-cta", "sticky-nav"],
+      "hero": ["trust-intro", "compact", "centered"],
+      "feature-grid": ["service-panels", "feature-list", "three-column"],
+      "process-steps": ["numbered", "checklist"],
+      "faq-list": ["list", "split"],
+      "testimonial-grid": ["trust-reviews", "three-column", "spotlight"],
+      "contact-cta": ["split", "centered"],
+      "site-footer": ["info-columns", "simple-bar"]
+    },
+    "avoidVariants": {},
+    "ctaLexicon": ["立即咨询", "预约沟通", "获取评估", "咨询顾问"],
+    "imageHints": ["顾问沟通", "专业办公环境", "面对面服务", "团队合影"]
+  },
+  {
+    "id": "product-showcase",
+    "label": "产品展示品牌",
+    "description": "适合消费品牌、单品官网、电商品牌馆、硬件新品展示页面。",
+    "matchKeywords": ["产品", "单品", "品牌", "电商", "商城", "零售", "消费", "新品", "首发", "包装", "商品"],
+    "fitIndustries": ["消费品", "电商", "品牌馆", "零售", "硬件"],
+    "themePreset": "lifestyle-brand-bright",
+    "iconDensity": "minimal",
+    "preferredBlocks": ["site-header", "hero", "feature-grid", "showcase-grid", "logo-cloud", "testimonial-grid", "pricing-grid", "contact-cta", "site-footer"],
+    "avoidBlocks": ["stats-strip"],
+    "preferredVariants": {
+      "site-header": ["showcase-nav", "nav-cta", "center-nav"],
+      "hero": ["product-spotlight", "centered", "compact"],
+      "feature-grid": ["product-highlights", "split-cards", "three-column"],
+      "showcase-grid": ["gallery-grid", "spotlight", "three-column"],
+      "testimonial-grid": ["brand-testimonials", "spotlight", "three-column"],
+      "pricing-grid": ["three-tier", "comparison"],
+      "contact-cta": ["centered", "split"],
+      "site-footer": ["simple-bar", "info-columns"]
+    },
+    "avoidVariants": {
+      "hero": ["split-metric"]
+    },
+    "ctaLexicon": ["立即购买", "查看产品", "了解详情", "获取报价"],
+    "imageHints": ["产品特写", "品牌陈列", "生活方式场景", "包装与细节"]
+  },
+  {
+    "id": "hospitality-leisure",
+    "label": "餐旅休闲体验",
+    "description": "适合餐饮、酒店、民宿、文旅、活动空间等重体验与氛围的页面。",
+    "matchKeywords": ["餐厅", "餐饮", "酒店", "民宿", "文旅", "旅行", "度假", "景区", "咖啡", "下午茶", "宴会", "空间"],
+    "fitIndustries": ["餐饮", "酒店", "文旅", "空间体验"],
+    "themePreset": "hospitality-amber-soft",
+    "iconDensity": "minimal",
+    "preferredBlocks": ["site-header", "hero", "showcase-grid", "feature-grid", "testimonial-grid", "faq-list", "contact-cta", "site-footer"],
+    "avoidBlocks": ["stats-strip"],
+    "preferredVariants": {
+      "site-header": ["brand-bar", "center-nav", "nav-cta"],
+      "hero": ["immersive-story", "centered", "compact"],
+      "showcase-grid": ["gallery-grid", "spotlight", "three-column"],
+      "feature-grid": ["lifestyle-cards", "three-column", "split-cards"],
+      "testimonial-grid": ["brand-testimonials", "editorial-quotes", "spotlight"],
+      "contact-cta": ["centered", "split"],
+      "site-footer": ["contact-footer", "simple-bar"]
+    },
+    "avoidVariants": {
+      "hero": ["split-metric"]
+    },
+    "ctaLexicon": ["立即预订", "查看菜单", "预约到店", "咨询档期"],
+    "imageHints": ["空间环境", "餐桌氛围", "场景体验", "人物互动"]
+  },
+  {
+    "id": "content-personal-brand",
+    "label": "内容与个人品牌",
+    "description": "适合个人顾问、创作者、工作室、教练、讲师、内容型品牌网站。",
+    "matchKeywords": ["个人品牌", "博主", "自媒体", "讲师", "教练", "导师", "工作室", "创作者", "内容品牌", "作品集", "portfolio"],
+    "fitIndustries": ["个人品牌", "内容创作", "顾问", "工作室"],
+    "themePreset": "editorial-neutral-focus",
+    "iconDensity": "none",
+    "preferredBlocks": ["site-header", "hero", "text-section", "showcase-grid", "testimonial-grid", "faq-list", "contact-cta", "site-footer"],
+    "avoidBlocks": ["stats-strip"],
+    "preferredVariants": {
+      "site-header": ["brand-bar", "center-nav", "nav-cta"],
+      "hero": ["editorial-profile", "centered", "compact"],
+      "text-section": ["centered", "contained"],
+      "showcase-grid": ["editorial-cases", "two-column", "spotlight"],
+      "testimonial-grid": ["editorial-quotes", "spotlight", "three-column"],
+      "faq-list": ["list", "split"],
+      "contact-cta": ["centered", "compact"],
+      "site-footer": ["simple-bar", "contact-footer"]
+    },
+    "avoidVariants": {
+      "hero": ["split-metric"]
+    },
+    "ctaLexicon": ["预约沟通", "查看作品", "联系我", "获取合作方案"],
+    "imageHints": ["人物肖像", "创作现场", "作品展示", "工作空间"]
+  }
+]

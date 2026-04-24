@@ -1,0 +1,945 @@
+[
+  {
+    "id": "site-header",
+    "label": "页头导航",
+    "category": "导航",
+    "description": "用于展示品牌标识、主导航菜单和顶部行动按钮。",
+    "aiHint": "当需求涉及官网、品牌站、企业页面或需要完整站点结构时优先使用。",
+    "defaultVariant": "nav-cta",
+    "iconPolicy": "none",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "nav-cta",
+        "label": "导航加按钮",
+        "description": "左侧品牌，中间导航，右侧主按钮，适合大多数企业官网。",
+        "fitProfiles": ["b2b-solution", "trust-service", "product-showcase"],
+        "styleTags": ["balanced", "conversion", "corporate"]
+      },
+      {
+        "id": "center-nav",
+        "label": "居中导航",
+        "description": "品牌与导航更居中，适合品牌感更强的页面。",
+        "fitProfiles": ["emotional-premium", "hospitality-leisure", "content-personal-brand", "product-showcase"],
+        "styleTags": ["brand", "editorial", "lifestyle"]
+      },
+      {
+        "id": "compact-bar",
+        "label": "紧凑顶栏",
+        "description": "更轻量的顶部栏，适合信息密度更高的页面。",
+        "fitProfiles": ["b2b-solution", "trust-service"],
+        "styleTags": ["compact", "dense", "utility"]
+      },
+      {
+        "id": "sticky-nav",
+        "label": "吸附导航",
+        "description": "导航吸附在页面顶部，适合内容较长、需要持续导航的页面。",
+        "fitProfiles": ["b2b-solution", "trust-service", "product-showcase"],
+        "styleTags": ["sticky", "conversion", "long-scroll"]
+      },
+      {
+        "id": "brand-bar",
+        "label": "品牌横栏",
+        "description": "更注重品牌氛围和留白的顶部栏，适合婚礼、内容品牌、餐旅等情绪型页面。",
+        "fitProfiles": ["emotional-premium", "hospitality-leisure", "content-personal-brand"],
+        "styleTags": ["brand", "soft", "editorial"]
+      },
+      {
+        "id": "trust-nav",
+        "label": "信任导航",
+        "description": "更清晰、更稳重的专业服务导航，适合法律、医疗、教育、咨询类站点。",
+        "fitProfiles": ["trust-service"],
+        "styleTags": ["trust", "professional", "clear"]
+      },
+      {
+        "id": "showcase-nav",
+        "label": "展示导航",
+        "description": "更适合产品和品牌展示的轻量导航，强调浏览与查看详情。",
+        "fitProfiles": ["product-showcase"],
+        "styleTags": ["showcase", "catalog", "lifestyle"]
+      }
+    ]
+  },
+  {
+    "id": "text-section",
+    "label": "文字区块",
+    "category": "基础",
+    "description": "用于放置标题、正文和简短补充说明。",
+    "aiHint": "当需求只需要一段说明文字、公司介绍或补充内容时可使用。",
+    "defaultVariant": "contained",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "contained",
+        "label": "常规文本",
+        "description": "标准标题正文布局，适合大多数说明内容。"
+      },
+      {
+        "id": "centered",
+        "label": "居中文本",
+        "description": "标题和正文居中，适合短文案或强调段落。"
+      }
+    ]
+  },
+  {
+    "id": "text-media",
+    "label": "左文右图",
+    "category": "基础",
+    "description": "用于左右图文编排，左侧文字右侧图片。",
+    "aiHint": "当需求强调图文介绍、产品说明或场景说明时可作为基础组合区块。",
+    "defaultVariant": "balanced",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "balanced",
+        "label": "均衡图文",
+        "description": "文字与图片并重，适合通用图文介绍。"
+      },
+      {
+        "id": "feature-copy",
+        "label": "重点说明",
+        "description": "文字更突出，适合配图说明和产品解读。"
+      }
+    ]
+  },
+  {
+    "id": "media-text",
+    "label": "左图右文",
+    "category": "基础",
+    "description": "用于左右图文编排，左侧图片右侧文字。",
+    "aiHint": "当需求需要交替图文节奏、案例说明或内容穿插时可使用。",
+    "defaultVariant": "balanced",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "balanced",
+        "label": "均衡图文",
+        "description": "图片与文字并重，适合通用图文介绍。"
+      },
+      {
+        "id": "feature-copy",
+        "label": "重点说明",
+        "description": "右侧文字更突出，适合案例或亮点解释。"
+      }
+    ]
+  },
+  {
+    "id": "heading-only",
+    "label": "标题块",
+    "category": "基础",
+    "description": "用于放置独立标题，适合章节开场或手动排版时建立层级。",
+    "aiHint": "主要用于手动设计页面时补充章节标题，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "left",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "left",
+        "label": "左对齐标题",
+        "description": "标题靠左，适合大多数页面布局。"
+      },
+      {
+        "id": "centered",
+        "label": "居中标题",
+        "description": "标题居中，适合品牌表达或分段章节。"
+      }
+    ]
+  },
+  {
+    "id": "paragraph-only",
+    "label": "正文块",
+    "category": "基础",
+    "description": "用于放置独立正文段落，适合自由补充说明文字。",
+    "aiHint": "主要用于手动设计页面时补充正文，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "narrow",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "narrow",
+        "label": "窄栏正文",
+        "description": "较适合长段落阅读的标准正文宽度。"
+      },
+      {
+        "id": "centered",
+        "label": "居中正文",
+        "description": "正文居中，适合短说明或强调性段落。"
+      }
+    ]
+  },
+  {
+    "id": "single-image",
+    "label": "单张图片",
+    "category": "基础",
+    "description": "用于插入一张独立图片，可带简短图片说明。",
+    "aiHint": "主要用于手动设计页面时补充视觉，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "standard",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "standard",
+        "label": "常规图片",
+        "description": "标准比例图片，适合中段图像插入。"
+      },
+      {
+        "id": "wide",
+        "label": "宽幅图片",
+        "description": "更宽的图片展示方式，适合横向视觉内容。"
+      }
+    ]
+  },
+  {
+    "id": "image-text-stack",
+    "label": "图文卡片",
+    "category": "基础",
+    "description": "用于插入一张图片和一段标题正文，适合轻量图文表达。",
+    "aiHint": "主要用于手动设计页面时补充轻量图文内容，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "stacked",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "stacked",
+        "label": "上下图文",
+        "description": "图片在上、文字在下的轻量图文结构。"
+      },
+      {
+        "id": "compact",
+        "label": "紧凑图文",
+        "description": "更适合短文案和较紧凑布局的图文块。"
+      }
+    ]
+  },
+  {
+    "id": "button-group",
+    "label": "按钮组",
+    "category": "基础",
+    "description": "用于插入独立行动按钮组，适合手动设计转化区域。",
+    "aiHint": "主要用于手动设计页面时补充按钮，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "inline",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "inline",
+        "label": "横向按钮",
+        "description": "按钮横向排列，适合常规操作区。"
+      },
+      {
+        "id": "stack",
+        "label": "纵向按钮",
+        "description": "按钮纵向堆叠，适合窄栏或强调操作。"
+      }
+    ]
+  },
+  {
+    "id": "button",
+    "label": "按钮",
+    "category": "基础",
+    "description": "用于插入单个按钮，适合手动设计页面时补充独立操作入口。",
+    "aiHint": "主要用于手动设计页面时补充单个按钮，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "primary",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "primary",
+        "label": "主按钮",
+        "description": "更强调操作的按钮样式。"
+      },
+      {
+        "id": "secondary",
+        "label": "次按钮",
+        "description": "更克制的按钮样式，适合辅助操作。"
+      }
+    ]
+  },
+  {
+    "id": "icon-button",
+    "label": "图标按钮",
+    "category": "基础",
+    "description": "用于插入带图标的按钮，适合强调功能型操作。",
+    "aiHint": "主要用于手动设计页面时补充带图标按钮，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "filled",
+    "iconPolicy": "required",
+    "variants": [
+      {
+        "id": "filled",
+        "label": "填充按钮",
+        "description": "图标和文字一起突出，适合主操作。"
+      },
+      {
+        "id": "ghost",
+        "label": "轻量按钮",
+        "description": "更轻的图标按钮，适合辅助操作。"
+      }
+    ]
+  },
+  {
+    "id": "link-inline",
+    "label": "行内链接",
+    "category": "基础",
+    "description": "用于插入一条轻量文字链接，适合段落之间的跳转入口。",
+    "aiHint": "主要用于手动设计页面时补充行内链接，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "inline",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "inline",
+        "label": "普通链接",
+        "description": "标准行内链接样式。"
+      },
+      {
+        "id": "emphasis",
+        "label": "强调链接",
+        "description": "更醒目的文字链接，适合提示下一步操作。"
+      }
+    ]
+  },
+  {
+    "id": "quote",
+    "label": "引言块",
+    "category": "基础",
+    "description": "用于放置单条引言、证言或强调性引用内容。",
+    "aiHint": "主要用于手动设计页面时插入单条引言，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "pullquote",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "pullquote",
+        "label": "强调引言",
+        "description": "更突出引用内容本身的表达方式。"
+      },
+      {
+        "id": "centered",
+        "label": "居中引言",
+        "description": "更适合品牌语句或简短强调内容。"
+      }
+    ]
+  },
+  {
+    "id": "list-block",
+    "label": "列表块",
+    "category": "基础",
+    "description": "用于放置项目列表、卖点清单或说明条目。",
+    "aiHint": "主要用于手动设计页面时插入条目列表，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "bullets",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "bullets",
+        "label": "项目符号",
+        "description": "标准项目列表，适合说明和卖点整理。"
+      },
+      {
+        "id": "checklist",
+        "label": "对勾清单",
+        "description": "更适合突出完成项、能力项或服务项。"
+      }
+    ]
+  },
+  {
+    "id": "layout-2col",
+    "label": "双列布局",
+    "category": "布局",
+    "description": "用于创建两个并排区域，适合手动插入其他区块或内容。",
+    "aiHint": "主要用于手动设计页面的基础排版容器。",
+    "defaultVariant": "equal",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "equal",
+        "label": "均分双列",
+        "description": "左右两列宽度相近，适合常规两栏布局。"
+      },
+      {
+        "id": "sidebar",
+        "label": "侧栏布局",
+        "description": "一侧较窄，一侧较宽，适合侧栏加正文。"
+      }
+    ]
+  },
+  {
+    "id": "gallery-grid",
+    "label": "纯画廊",
+    "category": "基础",
+    "description": "用于展示多张图片的轻量画廊，适合手动设计页面时补充视觉内容。",
+    "aiHint": "主要用于手动设计页面时插入图片画廊，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "grid",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "grid",
+        "label": "均分画廊",
+        "description": "规则网格排列，适合常规图片展示。"
+      },
+      {
+        "id": "mosaic",
+        "label": "拼贴画廊",
+        "description": "首张更大，适合更有层次的图片浏览。"
+      }
+    ]
+  },
+  {
+    "id": "layout-3col",
+    "label": "三列布局",
+    "category": "布局",
+    "description": "用于创建三个并排区域，适合手动组织卡片或栏目。",
+    "aiHint": "主要用于手动设计页面的基础排版容器。",
+    "defaultVariant": "equal",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "equal",
+        "label": "均分三列",
+        "description": "三列宽度一致，适合标准多栏布局。"
+      },
+      {
+        "id": "feature-first",
+        "label": "首列强调",
+        "description": "首列更宽，适合重点栏目加辅助内容。"
+      }
+    ]
+  },
+  {
+    "id": "card-basic",
+    "label": "基础卡片",
+    "category": "基础",
+    "description": "用于放置一张可自由编辑的基础卡片，可带图片、标题、正文和按钮。",
+    "aiHint": "主要用于手动设计页面时补充卡片化内容，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "media-top",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "media-top",
+        "label": "上图卡片",
+        "description": "图片在上，文字在下，适合多数卡片场景。"
+      },
+      {
+        "id": "outlined",
+        "label": "轻边框卡片",
+        "description": "更简洁的卡片表达，适合信息密度较轻的页面。"
+      }
+    ]
+  },
+  {
+    "id": "form-basic",
+    "label": "基础表单",
+    "category": "转化",
+    "description": "用于插入可编辑的基础表单结构，适合手动设计联系或收集需求区域。",
+    "aiHint": "主要用于手动设计页面时补充表单，一般不作为自动生成页面的主结构区块。",
+    "defaultVariant": "stacked",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "stacked",
+        "label": "纵向表单",
+        "description": "字段纵向排列，适合常规联系和咨询表单。"
+      },
+      {
+        "id": "inline-submit",
+        "label": "紧凑提交",
+        "description": "字段更紧凑，适合轻量留资区域。"
+      }
+    ]
+  },
+  {
+    "id": "contact-info",
+    "label": "联系信息",
+    "category": "转化",
+    "description": "用于展示电话、邮箱、地址、营业时间等联系信息。",
+    "aiHint": "主要用于手动设计页面时补充联系信息，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "cards",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "cards",
+        "label": "卡片联系",
+        "description": "将联系信息拆成卡片，适合页面中段或底部。"
+      },
+      {
+        "id": "inline",
+        "label": "纵向信息",
+        "description": "更紧凑的联系信息列表，适合侧栏或页脚前区域。"
+      }
+    ]
+  },
+  {
+    "id": "map-block",
+    "label": "地图块",
+    "category": "转化",
+    "description": "用于展示位置地图或到店路线信息。",
+    "aiHint": "主要用于手动设计页面时补充位置和到达信息，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "standard",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "standard",
+        "label": "标准地图",
+        "description": "单列地图展示，适合中段插入位置说明。"
+      },
+      {
+        "id": "split",
+        "label": "图文地图",
+        "description": "左侧说明、右侧地图，适合联系和到店页面。"
+      }
+    ]
+  },
+  {
+    "id": "stat-basic",
+    "label": "单个指标",
+    "category": "内容",
+    "description": "用于突出一个关键数字或核心指标，适合手动设计数据点。",
+    "aiHint": "主要用于手动设计页面时补充单个数据点，不作为自动生成页面的主结构区块。",
+    "defaultVariant": "highlight",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "highlight",
+        "label": "强调指标",
+        "description": "突出数值本身，适合重点展示单个结果。"
+      },
+      {
+        "id": "minimal",
+        "label": "简洁指标",
+        "description": "更克制的数据展示方式，适合嵌入式排版。"
+      }
+    ]
+  },
+  {
+    "id": "divider-spacer",
+    "label": "分隔留白",
+    "category": "辅助",
+    "description": "用于内容分段、留白或轻量分隔。",
+    "aiHint": "当页面需要中段过渡、留白或内容分隔时可使用。",
+    "defaultVariant": "line",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "line",
+        "label": "细线分隔",
+        "description": "用一条轻量分隔线拉开内容节奏。"
+      },
+      {
+        "id": "space",
+        "label": "纯留白",
+        "description": "不加线，只保留留白间隔。"
+      }
+    ]
+  },
+  {
+    "id": "hero",
+    "label": "主视觉",
+    "category": "首屏",
+    "description": "用于页面开场、标题表达和主转化按钮。",
+    "aiHint": "当需求提到官网、首页、品牌定位、产品介绍开场时优先使用。",
+    "defaultVariant": "split-metric",
+    "iconPolicy": "contextual",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "split-metric",
+        "label": "分栏指标",
+        "description": "左侧标题文案，右侧指标信息，适合科技和企业官网。",
+        "fitProfiles": ["b2b-solution"],
+        "avoidProfiles": ["emotional-premium", "hospitality-leisure", "content-personal-brand"],
+        "styleTags": ["analytical", "structured", "corporate"]
+      },
+      {
+        "id": "centered",
+        "label": "居中首屏",
+        "description": "内容居中排列，适合品牌表达和强主标题页面。",
+        "fitProfiles": ["emotional-premium", "product-showcase", "hospitality-leisure", "content-personal-brand", "trust-service"],
+        "styleTags": ["brand", "editorial", "immersive"]
+      },
+      {
+        "id": "compact",
+        "label": "紧凑首屏",
+        "description": "更短、更直接的首屏结构，适合转化导向页面。",
+        "fitProfiles": ["b2b-solution", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand", "emotional-premium"],
+        "styleTags": ["conversion", "concise", "practical"]
+      },
+      {
+        "id": "immersive-story",
+        "label": "沉浸叙事",
+        "description": "图片主导、文案压图的沉浸首屏，适合婚礼、餐旅、美学与情绪型品牌页面。",
+        "fitProfiles": ["emotional-premium", "hospitality-leisure"],
+        "styleTags": ["immersive", "image-led", "emotional"]
+      },
+      {
+        "id": "trust-intro",
+        "label": "信任引导",
+        "description": "左侧清晰说明、右侧专业信任信息的首屏，适合法律、医疗、教育与咨询页面。",
+        "fitProfiles": ["trust-service"],
+        "styleTags": ["trust", "assurance", "service"]
+      },
+      {
+        "id": "product-spotlight",
+        "label": "产品聚焦",
+        "description": "更强调产品主图和核心卖点的展示型首屏，适合品牌馆、电商和消费品页面。",
+        "fitProfiles": ["product-showcase"],
+        "styleTags": ["product", "spotlight", "catalog"]
+      },
+      {
+        "id": "editorial-profile",
+        "label": "人物主张",
+        "description": "更适合个人品牌与工作室的编辑式首屏，强调人物形象和观点表达。",
+        "fitProfiles": ["content-personal-brand"],
+        "styleTags": ["editorial", "portrait", "personal-brand"]
+      }
+    ]
+  },
+  {
+    "id": "logo-cloud",
+    "label": "品牌墙",
+    "category": "品牌",
+    "description": "用于展示客户、合作伙伴或信任背书。",
+    "aiHint": "当需求提到品牌、客户、合作、背书、信任时优先使用。",
+    "defaultVariant": "row",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "row",
+        "label": "横向排列",
+        "description": "横向展示品牌或客户标识，适合简洁背书。"
+      },
+      {
+        "id": "grid",
+        "label": "网格排列",
+        "description": "更整齐地展示多个品牌标识，适合客户较多时使用。"
+      }
+    ]
+  },
+  {
+    "id": "feature-grid",
+    "label": "功能模块",
+    "category": "内容",
+    "description": "用于展示产品能力、服务模块和核心卖点。",
+    "aiHint": "当需求提到产品、功能、能力、服务、优势时优先使用。",
+    "defaultVariant": "three-column",
+    "iconPolicy": "contextual",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "product-showcase", "hospitality-leisure"],
+    "variants": [
+      {
+        "id": "three-column",
+        "label": "三列卡片",
+        "description": "适合均衡展示多个能力点，是默认功能区布局。",
+        "fitProfiles": ["emotional-premium", "product-showcase", "hospitality-leisure", "trust-service"],
+        "styleTags": ["balanced", "cards", "brand"]
+      },
+      {
+        "id": "feature-list",
+        "label": "列表说明",
+        "description": "适合服务流程类或条目较长的说明内容。",
+        "fitProfiles": ["trust-service", "b2b-solution"],
+        "styleTags": ["explanatory", "service", "clear"]
+      },
+      {
+        "id": "split-cards",
+        "label": "分栏卡片",
+        "description": "适合重点突出少量功能模块，强调单块信息。",
+        "fitProfiles": ["b2b-solution", "product-showcase", "emotional-premium"],
+        "styleTags": ["spotlight", "premium", "structured"]
+      },
+      {
+        "id": "service-panels",
+        "label": "服务面板",
+        "description": "更清晰地解释服务内容与交付方式，适合法律、教育、医疗、咨询类页面。",
+        "fitProfiles": ["trust-service"],
+        "styleTags": ["service", "trust", "clear"]
+      },
+      {
+        "id": "lifestyle-cards",
+        "label": "氛围卡片",
+        "description": "更强调图片氛围与品牌质感的功能卡片，适合婚礼、餐旅、美业等页面。",
+        "fitProfiles": ["emotional-premium", "hospitality-leisure"],
+        "styleTags": ["lifestyle", "image-led", "premium"]
+      },
+      {
+        "id": "product-highlights",
+        "label": "产品亮点",
+        "description": "更强调产品展示和亮点聚焦的模块区，适合品牌馆与消费品页面。",
+        "fitProfiles": ["product-showcase"],
+        "styleTags": ["product", "highlight", "catalog"]
+      }
+    ]
+  },
+  {
+    "id": "stats-strip",
+    "label": "指标条",
+    "category": "内容",
+    "description": "用于突出效率、结果、交付速度和关键数字。",
+    "aiHint": "当需求提到数据、效率、提升、结果、工业、指标时优先使用。",
+    "defaultVariant": "four-stats",
+    "iconPolicy": "required",
+    "fitProfiles": ["b2b-solution", "trust-service"],
+    "avoidProfiles": ["emotional-premium", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "four-stats",
+        "label": "四项指标",
+        "description": "适合紧凑展示多个关键数字。",
+        "fitProfiles": ["b2b-solution"],
+        "styleTags": ["data", "compact", "analytical"]
+      },
+      {
+        "id": "cards",
+        "label": "指标卡片",
+        "description": "适合强调每个指标的独立价值，视觉更稳。",
+        "fitProfiles": ["b2b-solution", "trust-service"],
+        "styleTags": ["data", "cards", "assurance"]
+      }
+    ]
+  },
+  {
+    "id": "process-steps",
+    "label": "流程步骤",
+    "category": "内容",
+    "description": "用于说明服务流程、实施步骤和交付过程。",
+    "aiHint": "当需求提到流程、服务、实施、交付、定制时优先使用。",
+    "defaultVariant": "numbered",
+    "iconPolicy": "contextual",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "hospitality-leisure"],
+    "variants": [
+      {
+        "id": "numbered",
+        "label": "编号步骤",
+        "description": "适合标准流程、实施步骤和交付节奏说明。",
+        "fitProfiles": ["b2b-solution", "trust-service"],
+        "styleTags": ["process", "structured", "clear"]
+      },
+      {
+        "id": "timeline",
+        "label": "时间线",
+        "description": "适合强调阶段推进和顺序关系。",
+        "fitProfiles": ["b2b-solution", "emotional-premium"],
+        "styleTags": ["narrative", "sequence", "journey"]
+      },
+      {
+        "id": "checklist",
+        "label": "清单式",
+        "description": "适合轻量流程和服务条目整理。",
+        "fitProfiles": ["trust-service", "hospitality-leisure"],
+        "styleTags": ["simple", "lightweight", "service"]
+      }
+    ]
+  },
+  {
+    "id": "showcase-grid",
+    "label": "案例展示",
+    "category": "内容",
+    "description": "用于展示项目案例、作品集或代表性场景。",
+    "aiHint": "当需求提到案例、项目、作品、客户项目时优先使用。",
+    "defaultVariant": "spotlight",
+    "iconPolicy": "none",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "spotlight",
+        "label": "聚焦案例",
+        "description": "突出一个重点案例，再补充多个次级案例。",
+        "fitProfiles": ["b2b-solution", "emotional-premium", "product-showcase", "hospitality-leisure"],
+        "styleTags": ["hero-case", "editorial", "featured"]
+      },
+      {
+        "id": "three-column",
+        "label": "三列案例",
+        "description": "适合均衡展示多个案例卡片。",
+        "fitProfiles": ["product-showcase", "hospitality-leisure"],
+        "styleTags": ["grid", "catalog", "balanced"]
+      },
+      {
+        "id": "two-column",
+        "label": "双列案例",
+        "description": "适合图文更长、信息更重的案例场景。",
+        "fitProfiles": ["content-personal-brand", "emotional-premium", "b2b-solution"],
+        "styleTags": ["editorial", "storytelling", "detailed"]
+      },
+      {
+        "id": "editorial-cases",
+        "label": "编辑案例",
+        "description": "更像作品集和品牌案例叙事的展示方式，适合婚礼、内容品牌、工作室页面。",
+        "fitProfiles": ["emotional-premium", "content-personal-brand"],
+        "styleTags": ["editorial", "portfolio", "brand-story"]
+      },
+      {
+        "id": "gallery-grid",
+        "label": "画廊陈列",
+        "description": "更强调画面浏览和陈列感，适合餐旅空间、产品品牌和体验型页面。",
+        "fitProfiles": ["product-showcase", "hospitality-leisure"],
+        "styleTags": ["gallery", "visual", "browsing"]
+      }
+    ]
+  },
+  {
+    "id": "testimonial-grid",
+    "label": "客户评价",
+    "category": "品牌",
+    "description": "用于加入客户证言和信任增强内容。",
+    "aiHint": "当需求提到评价、口碑、客户反馈、信任时优先使用。",
+    "defaultVariant": "three-column",
+    "iconPolicy": "none",
+    "fitProfiles": ["emotional-premium", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand", "b2b-solution"],
+    "variants": [
+      {
+        "id": "three-column",
+        "label": "三列评价",
+        "description": "适合展示多个简短客户评价。",
+        "fitProfiles": ["trust-service", "b2b-solution", "product-showcase"],
+        "styleTags": ["grid", "proof", "balanced"]
+      },
+      {
+        "id": "spotlight",
+        "label": "聚焦评价",
+        "description": "适合突出一条强评价，再补两条辅助评价。",
+        "fitProfiles": ["emotional-premium", "hospitality-leisure", "content-personal-brand"],
+        "styleTags": ["editorial", "quote-led", "emotional"]
+      },
+      {
+        "id": "editorial-quotes",
+        "label": "编辑证言",
+        "description": "更像品牌故事和人物证言的排版，适合婚礼、内容品牌、工作室和情绪型页面。",
+        "fitProfiles": ["emotional-premium", "content-personal-brand", "hospitality-leisure"],
+        "styleTags": ["editorial", "storytelling", "portrait"]
+      },
+      {
+        "id": "trust-reviews",
+        "label": "信任评价",
+        "description": "更强调专业背书与清晰信息层级，适合法律、教育、医疗、咨询和 B2B 页面。",
+        "fitProfiles": ["trust-service", "b2b-solution"],
+        "styleTags": ["trust", "assurance", "service"]
+      },
+      {
+        "id": "brand-testimonials",
+        "label": "品牌口碑",
+        "description": "更强调产品口碑和品牌感的评价样式，适合品牌馆、餐旅和体验型页面。",
+        "fitProfiles": ["product-showcase", "hospitality-leisure"],
+        "styleTags": ["brand", "social-proof", "lifestyle"]
+      }
+    ]
+  },
+  {
+    "id": "pricing-grid",
+    "label": "价格方案",
+    "category": "转化",
+    "description": "用于展示套餐、价格层级和方案差异。",
+    "aiHint": "当需求提到价格、套餐、报价、付费时优先使用。",
+    "defaultVariant": "three-tier",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "three-tier",
+        "label": "三档套餐",
+        "description": "适合标准化价格与套餐分层。"
+      },
+      {
+        "id": "comparison",
+        "label": "对比方案",
+        "description": "适合重点突出核心差异和推荐方案。"
+      }
+    ]
+  },
+  {
+    "id": "faq-list",
+    "label": "常见问题",
+    "category": "转化",
+    "description": "用于提前回答客户顾虑和决策问题。",
+    "aiHint": "当需求提到 FAQ、常见问题、疑问解答时优先使用。",
+    "defaultVariant": "list",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "list",
+        "label": "单列问答",
+        "description": "适合标准 FAQ 列表，便于阅读。"
+      },
+      {
+        "id": "split",
+        "label": "双列问答",
+        "description": "适合问题较多时压缩页面高度。"
+      }
+    ]
+  },
+  {
+    "id": "team-grid",
+    "label": "团队介绍",
+    "category": "品牌",
+    "description": "用于介绍核心成员、角色分工和专业背景。",
+    "aiHint": "当需求提到团队、关于我们、成员、顾问时优先使用。",
+    "defaultVariant": "cards",
+    "iconPolicy": "none",
+    "variants": [
+      {
+        "id": "cards",
+        "label": "团队卡片",
+        "description": "适合展示多个角色和成员分工。"
+      },
+      {
+        "id": "row",
+        "label": "横向团队",
+        "description": "适合成员较少、信息更精简的团队展示。"
+      }
+    ]
+  },
+  {
+    "id": "contact-cta",
+    "label": "联系转化",
+    "category": "转化",
+    "description": "用于承接表单、电话、微信、预约演示等下一步动作。",
+    "aiHint": "所有页面都应该有一个明确的转化区块，通常放在最后。",
+    "defaultVariant": "split",
+    "iconPolicy": "contextual",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "split",
+        "label": "分栏转化",
+        "description": "左侧说明，右侧主按钮，适合标准转化区。",
+        "fitProfiles": ["b2b-solution", "trust-service"],
+        "styleTags": ["conversion", "structured", "corporate"]
+      },
+      {
+        "id": "centered",
+        "label": "居中转化",
+        "description": "适合更强的行动号召和简洁页面结尾。",
+        "fitProfiles": ["emotional-premium", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+        "styleTags": ["brand", "focused", "emotional"]
+      },
+      {
+        "id": "compact",
+        "label": "紧凑转化",
+        "description": "适合信息密度较高的页面末尾。",
+        "fitProfiles": ["content-personal-brand", "b2b-solution"],
+        "styleTags": ["compact", "lightweight", "utility"]
+      }
+    ]
+  },
+  {
+    "id": "site-footer",
+    "label": "页脚信息",
+    "category": "页脚",
+    "description": "用于承接版权信息、底部链接、品牌说明和最后的辅助导航。",
+    "aiHint": "当需求需要完整网站结构、页脚信息、底部联系方式或版权说明时优先使用。",
+    "defaultVariant": "info-columns",
+    "iconPolicy": "none",
+    "fitProfiles": ["b2b-solution", "emotional-premium", "trust-service", "product-showcase", "hospitality-leisure", "content-personal-brand"],
+    "variants": [
+      {
+        "id": "info-columns",
+        "label": "信息分栏",
+        "description": "左侧品牌说明，右侧多项底部链接，适合标准官网页脚。",
+        "fitProfiles": ["b2b-solution", "trust-service"],
+        "styleTags": ["corporate", "dense", "structured"]
+      },
+      {
+        "id": "simple-bar",
+        "label": "简洁底栏",
+        "description": "单层底部信息条，适合更简洁的页面。",
+        "fitProfiles": ["emotional-premium", "product-showcase", "content-personal-brand"],
+        "styleTags": ["minimal", "brand", "clean"]
+      },
+      {
+        "id": "contact-footer",
+        "label": "联系页脚",
+        "description": "底部保留品牌说明和辅助联系按钮，适合转化导向页面。",
+        "fitProfiles": ["hospitality-leisure", "emotional-premium", "product-showcase", "trust-service"],
+        "styleTags": ["conversion", "contact", "service"]
+      }
+    ]
+  }
+]

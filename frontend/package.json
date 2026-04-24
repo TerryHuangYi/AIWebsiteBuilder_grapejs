@@ -1,0 +1,22 @@
+{
+  "name": "aiwebsitebuilder-grapejs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "dotnet run --project ../backend/AiWebsiteBuilder.Api",
+    "build": "tsc && vite build",
+    "build:api": "dotnet build ../backend/AiWebsiteBuilder.Api",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "grapesjs": "^0.22.15",
+    "vue": "^3.5.32"
+  }
+}

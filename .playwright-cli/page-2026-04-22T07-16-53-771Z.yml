@@ -1,0 +1,238 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - group "预览设备" [ref=e6]:
+        - button "桌面" [ref=e7] [cursor=pointer]
+        - button "平板" [ref=e8] [cursor=pointer]
+        - button "手机" [ref=e9] [cursor=pointer]
+      - group "编辑操作" [ref=e10]:
+        - button "AI建站" [ref=e11] [cursor=pointer]
+        - button "恢复示例" [ref=e12] [cursor=pointer]
+        - button "清空画布" [ref=e13] [cursor=pointer]
+        - button "预览页面" [ref=e14] [cursor=pointer]
+        - button "导出代码" [ref=e15] [cursor=pointer]
+    - generic [ref=e16]:
+      - complementary [ref=e17]:
+        - generic [ref=e18]:
+          - heading "区块" [level=3] [ref=e19]
+          - generic [ref=e20]: Blocks
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - generic [ref=e25] [cursor=pointer]:
+              - generic [ref=e26]: 
+              - text: 首屏
+            - generic "主视觉" [ref=e28]:
+              - generic: 主视觉
+          - generic [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: 
+              - text: 品牌
+            - generic [ref=e32]:
+              - generic "品牌墙" [ref=e33]:
+                - generic: 品牌墙
+              - generic "客户评价" [ref=e34]:
+                - generic: 客户评价
+              - generic "团队介绍" [ref=e35]:
+                - generic: 团队介绍
+          - generic [ref=e36]:
+            - generic [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: 
+              - text: 内容
+            - generic [ref=e39]:
+              - generic "功能模块" [ref=e40]:
+                - generic: 功能模块
+              - generic "指标条" [ref=e41]:
+                - generic: 指标条
+              - generic "流程步骤" [ref=e42]:
+                - generic: 流程步骤
+              - generic "案例展示" [ref=e43]:
+                - generic: 案例展示
+          - generic [ref=e44]:
+            - generic [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: 
+              - text: 转化
+            - generic [ref=e47]:
+              - generic "价格方案" [ref=e48]:
+                - generic: 价格方案
+              - generic "常见问题" [ref=e49]:
+                - generic: 常见问题
+              - generic "联系转化" [ref=e50]:
+                - generic: 联系转化
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - strong [ref=e53]: 画布
+          - generic [ref=e54]: Desktop
+        - iframe [ref=e61]:
+          - main [ref=f2e3]:
+            - generic [ref=f2e4]:
+              - generic [ref=f2e5]:
+                - generic [ref=f2e6]: HERO
+                - heading "搭建一版清晰的页面首屏" [level=1] [ref=f2e7]
+                - paragraph [ref=f2e8]: 通过标题、描述和行动按钮，让访客快速知道你是谁、做什么、下一步该做什么。
+                - generic [ref=f2e9]:
+                  - link "立即咨询" [ref=f2e10] [cursor=pointer]:
+                    - /url: "#contact"
+                  - link "查看详情" [ref=f2e11] [cursor=pointer]:
+                    - /url: "#content"
+              - generic [ref=f2e12]:
+                - article [ref=f2e13]:
+                  - generic [ref=f2e14]: MODULE
+                  - strong [ref=f2e15]: HERO
+                - article [ref=f2e16]:
+                  - generic [ref=f2e17]: STYLE
+                  - strong [ref=f2e18]: BLUE
+                - article [ref=f2e19]:
+                  - generic [ref=f2e20]: MODE
+                  - strong [ref=f2e21]: EDITABLE
+            - generic [ref=f2e22]:
+              - article [ref=f2e23]:
+                - generic [ref=f2e24]: SECTION A
+                - heading "核心能力" [level=3] [ref=f2e25]
+                - paragraph [ref=f2e26]: 适合展示产品能力、服务模块和关键卖点。
+              - article [ref=f2e27]:
+                - generic [ref=f2e28]: SECTION B
+                - heading "功能亮点" [level=3] [ref=f2e29]
+                - paragraph [ref=f2e30]: 适合说明差异化特性和使用价值。
+              - article [ref=f2e31]:
+                - generic [ref=f2e32]: SECTION C
+                - heading "应用场景" [level=3] [ref=f2e33]
+                - paragraph [ref=f2e34]: 适合连接行业场景和业务结果。
+            - generic [ref=f2e35]:
+              - article [ref=f2e36]:
+                - generic [ref=f2e37]: UPTIME
+                - strong [ref=f2e38]: 99.8%
+              - article [ref=f2e39]:
+                - generic [ref=f2e40]: DELIVERY
+                - strong [ref=f2e41]: 24H
+              - article [ref=f2e42]:
+                - generic [ref=f2e43]: CLIENTS
+                - strong [ref=f2e44]: 300+
+            - generic [ref=f2e45]:
+              - generic [ref=f2e46]:
+                - generic [ref=f2e47]: PROCESS
+                - heading "交付流程" [level=2] [ref=f2e48]
+                - paragraph [ref=f2e49]: 适合说明项目推进方式和工作步骤。
+              - generic [ref=f2e50]:
+                - article [ref=f2e51]:
+                  - generic [ref=f2e52]: "01"
+                  - heading "需求梳理" [level=3] [ref=f2e53]
+                  - paragraph [ref=f2e54]: 先明确页面目标、受众和模块范围。
+                - article [ref=f2e55]:
+                  - generic [ref=f2e56]: "02"
+                  - heading "方案搭建" [level=3] [ref=f2e57]
+                  - paragraph [ref=f2e58]: 按结构拼出页面，再补文案和视觉。
+                - article [ref=f2e59]:
+                  - generic [ref=f2e60]: "03"
+                  - heading "上线交付" [level=3] [ref=f2e61]
+                  - paragraph [ref=f2e62]: 完成校验和发布，持续迭代优化。
+            - generic [ref=f2e63]:
+              - generic [ref=f2e64]:
+                - generic [ref=f2e65]: CONTACT
+                - heading "把下一步动作放在这里" [level=2] [ref=f2e66]
+                - paragraph [ref=f2e67]: 适合放表单、电话、微信、预约演示或销售咨询入口。
+              - link "立即联系" [ref=f2e68] [cursor=pointer]:
+                - /url: "#"
+      - complementary [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - heading "样式" [level=3] [ref=e65]
+            - generic [ref=e66]: Styles
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - generic [ref=e70] [cursor=pointer]:
+                - img [ref=e72]
+                - generic [ref=e74]: 排版
+              - generic [ref=e75]:
+                - generic [ref=e76]:
+                  - generic [ref=e78]: Font family
+                  - combobox [ref=e82]:
+                    - option "Arial" [selected]
+                    - option "Arial Black"
+                    - option "Brush Script MT"
+                    - option "Comic Sans MS"
+                    - option "Courier New"
+                    - option "Georgia"
+                    - option "Helvetica"
+                    - option "Impact"
+                    - option "Lucida Sans Unicode"
+                    - option "Tahoma"
+                    - option "Times New Roman"
+                    - option "Trebuchet MS"
+                    - option "Verdana"
+                - generic [ref=e85]:
+                  - generic [ref=e87]: Font size
+                  - generic [ref=e89]:
+                    - textbox "medium" [ref=e91]
+                    - combobox [ref=e93]:
+                      - option "px" [selected]
+                      - option "%"
+                      - option "em"
+                      - option "rem"
+                      - option "vh"
+                      - option "vw"
+                - generic [ref=e97]:
+                  - generic [ref=e99]: Font weight
+                  - combobox [ref=e103]:
+                    - option "Thin"
+                    - option "Extra-Light"
+                    - option "Light"
+                    - option "Normal" [selected]
+                    - option "Medium"
+                    - option "Semi-Bold"
+                    - option "Bold"
+                    - option "Extra-Bold"
+                    - option "Ultra-Bold"
+                - generic [ref=e106]:
+                  - generic [ref=e108]: Letter spacing
+                  - generic [ref=e110]:
+                    - textbox "normal" [ref=e112]
+                    - combobox [ref=e114]:
+                      - option "px" [selected]
+                      - option "%"
+                      - option "em"
+                      - option "rem"
+                      - option "vh"
+                      - option "vw"
+                - generic [ref=e118]:
+                  - generic [ref=e120]: Color
+                  - textbox "black" [ref=e124]
+                - generic [ref=e129]:
+                  - generic [ref=e131]: Line height
+                  - generic [ref=e133]:
+                    - textbox "normal" [ref=e135]
+                    - combobox [ref=e137]:
+                      - option "px" [selected]
+                      - option "%"
+                      - option "em"
+                      - option "rem"
+                      - option "vh"
+                      - option "vw"
+                - generic [ref=e141]:
+                  - generic [ref=e143]: Text align
+                  - generic [ref=e146]:
+                    - generic [ref=e148] [cursor=pointer]: left
+                    - generic [ref=e150] [cursor=pointer]: center
+                    - generic [ref=e152] [cursor=pointer]: right
+                    - generic [ref=e154] [cursor=pointer]: justify
+            - generic [ref=e156] [cursor=pointer]:
+              - img [ref=e158]
+              - generic [ref=e160]: 尺寸
+            - generic [ref=e162] [cursor=pointer]:
+              - img [ref=e164]
+              - generic [ref=e166]: 装饰
+        - generic [ref=e167]:
+          - generic [ref=e168]:
+            - heading "图层" [level=3] [ref=e169]
+            - generic [ref=e170]: Layers
+          - generic [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]:
+              - img [ref=e177]
+              - generic "Body" [ref=e181]:
+                - img [ref=e183]
+                - generic [ref=e185]: Body
+            - generic [ref=e187]: "1"
+        - generic [ref=e188]:
+          - generic [ref=e189]:
+            - heading "属性" [level=3] [ref=e190]
+            - generic [ref=e191]: Variants
+          - paragraph [ref=e193]: 选中一个区块后，可以在这里切换布局变体。
